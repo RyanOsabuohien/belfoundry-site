@@ -218,12 +218,12 @@ function App() {
           <p className="section-label">Services</p>
 
           <div className="split">
-            <h2>Strategic brand systems built through the right mix of clarity, identity, web, content, and AI.</h2>
+            <h2>Strategic brand systems built through clarity, identity, web, content, and AI.</h2>
 
             <p>
-              BelFoundry brings the essential pieces of modern brand-building into one focused system,
-              combining perception, positioning, design, content, SEO, and creative execution so your
-              business stops feeling scattered and starts showing up with intention.
+              BelFoundry combines perception, positioning, design, content, SEO-conscious structure,
+              and creative execution so your business stops feeling scattered and starts showing up
+              with intention.
             </p>
           </div>
 
@@ -301,14 +301,16 @@ function App() {
 
       <section className="section work" id="work">
         <FadeIn className="section-inner">
-          <p className="section-label">Brand Directions</p>
+          <p className="section-label">Selected Work</p>
 
           <div className="split">
-            <h2>Strategic transformations for brands ready to look more trusted, distinctive, and valuable.</h2>
+            <h2>Brand studies built around clarity, credibility, and transformation.</h2>
 
             <p>
-              These directions show the kind of clarity, identity, and digital presence BelFoundry
-              helps create for startups, founders, and growing businesses.
+              BelFoundry’s launch portfolio brings together founder-led identity work,
+              product-brand support, and website transformation projects — showing how
+              strategy, design, web presence, and creative content can make a brand feel
+              more trusted, polished, and valuable.
             </p>
           </div>
 
@@ -317,19 +319,19 @@ function App() {
               <img src={websiteMockup} alt="Premium website mockup" />
 
               <div>
-                <p>Startup Brand Refresh</p>
-                <h3>Turning a promising startup from unclear and generic into sharp, credible, and investor-ready.</h3>
+                <p>BelFoundry Identity System</p>
+                <h3>A founder-led brand system shaped through strategy, identity, storytelling, website design, and launch planning.</h3>
               </div>
             </article>
 
             <article className="work-card">
-              <p>Founder-Led Brand</p>
-              <h3>Shaping a personal brand that feels focused, premium, and easier to trust.</h3>
+              <p>TXMEG Brand Launch Support</p>
+              <h3>A simple premium web presence, product visuals, and launch content direction for an online scrubs and hospital essentials business.</h3>
             </article>
 
             <article className="work-card">
-              <p>AI Creative Campaign</p>
-              <h3>Building campaign visuals and storytelling assets that make the brand more memorable.</h3>
+              <p>Website Transformation</p>
+              <h3>A before-and-after website upgrade for a credible estate surveying and valuation company that needed a stronger online presence.</h3>
             </article>
           </div>
         </FadeIn>
@@ -337,23 +339,24 @@ function App() {
 
       <section className="section challenge" id="challenge">
         <FadeIn className="section-inner challenge-card">
-          <p className="section-label">July Challenge</p>
+          <p className="section-label">Coming In July</p>
 
-          <h2>A guided brand clarity exercise for people ready to stop guessing.</h2>
+          <h2>The Second-Half Brand Reset Challenge</h2>
 
           <p>
-            The July Challenge is for founders, creators, and business owners who know their brand
-            needs to look better, sound clearer, and feel more trusted, but do not know where to start.
+            A 30-day brand-building challenge for founders, creators, startups, and business
+            owners ready to stop postponing their brand and enter the second half of the year
+            with more clarity, consistency, and confidence.
           </p>
 
           <div className="challenge-points">
             <span>Clarify your positioning</span>
-            <span>Define your brand direction</span>
+            <span>Shape your brand direction</span>
             <span>Improve your visual presence</span>
-            <span>Plan your next launch step</span>
+            <span>Build stronger content habits</span>
           </div>
 
-          <a href="#contact" className="btn btn-primary">Join the July Challenge</a>
+          <a href="#contact" className="btn btn-primary">Join the Brand Reset</a>
         </FadeIn>
       </section>
 
@@ -361,18 +364,20 @@ function App() {
         <FadeIn className="section-inner about-grid">
           <div>
             <p className="section-label">About BelFoundry</p>
-            <h2>A brand transformation studio for businesses ready to be taken seriously.</h2>
+            <h2>A premium brand-building studio shaped by strategy, story, and craft.</h2>
           </div>
 
           <div className="about-copy">
             <p>
-              BelFoundry exists for founders, creators, startups, and growing businesses who know
-              their brand has more potential than their current presence shows.
+              BelFoundry was founded by Ryan Osabuohien Osamudiamen with a simple belief:
+              strong brands are not accidental. They are forged through clarity, strategy,
+              taste, storytelling, and consistent creative expression.
             </p>
 
             <p>
-              We help shape the strategy, identity, website, content, and creative systems behind
-              brands that need to feel clearer, more premium, and more trusted in the market.
+              The studio exists to help founders, startups, personal brands, and growing
+              businesses move from scattered ideas and inconsistent presentation to strategic
+              brand systems built for credibility, distinction, and growth.
             </p>
           </div>
         </FadeIn>
@@ -429,10 +434,10 @@ function App() {
 
             <div>
               <h4>Social</h4>
-              <a href="https://instagram.com/belfoundry" target="_blank" rel="noreferrer">Instagram</a>
-              <a href="https://linkedin.com/company/belfoundry" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a href="https://x.com/belfoundry" target="_blank" rel="noreferrer">X / Twitter</a>
-              <a href="https://tiktok.com/@belfoundry" target="_blank" rel="noreferrer">TikTok</a>
+              <span>Instagram: @belfoundry</span>
+              <span>LinkedIn: BelFoundry</span>
+              <span>X/Twitter: @belfoundry</span>
+              <span>TikTok: @belfoundry</span>
               <span>Facebook: BelFoundry</span>
             </div>
 
