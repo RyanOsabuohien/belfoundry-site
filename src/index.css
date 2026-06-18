@@ -943,6 +943,10 @@ h1 {
   .model-grid {
     grid-template-columns: 1fr;
   }
+
+  .section {
+  padding: 72px 0;
+}
 }
 
 /* Mobile */
@@ -1158,4 +1162,8 @@ h1 {
     height: 210px;
     border-radius: 18px;
   }
+
+  .section {
+  padding: 60px 0;
+}
 }
