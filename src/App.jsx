@@ -1,10 +1,12 @@
 import { useState } from 'react'
 import { motion } from 'motion/react'
 import logoHorizontal from './assets/logo-horizontal.png'
-import heroMark from './assets/hero-mark.png'
-import websiteMockup from './assets/website-mockup.jpg'
-import brandSystem from './assets/brand-system.jpg'
+import heroMark from './assets/hero-mark.webp'
+import brandSystem from './assets/brand-system.webp'
 import wordmark from './assets/wordmark.png'
+import belfoundryIdentity from './assets/belfoundry-identity.webp'
+import txmegMockup from './assets/txmeg-mockup.webp'
+import odumTransformation from './assets/odum-transformation.webp'
 
 const FadeIn = ({ children, className = '' }) => {
   return (
@@ -89,6 +91,7 @@ function App() {
           }}>Contact</a>
         </div>
       </nav>
+
       <section className="hero">
         <motion.p
           className="eyebrow"
@@ -213,7 +216,7 @@ function App() {
         </FadeIn>
       </section>
 
-     <section className="section services" id="services">
+      <section className="section services" id="services">
         <FadeIn className="section-inner">
           <p className="section-label">Services</p>
 
@@ -248,8 +251,8 @@ function App() {
 
             <article className="service-card">
               <span>04</span>
-              <h3>Social & Content Systems</h3>
-              <p>Content planning, writing, brand voice, social consistency, and storytelling systems.</p>
+              <h3>Digital Marketing & Content Systems</h3>
+              <p>Social media management, content strategy, digital campaign planning, brand voice, launch content, and storytelling systems.</p>
             </article>
 
             <article className="service-card">
@@ -316,7 +319,7 @@ function App() {
 
           <div className="work-grid">
             <article className="work-card large work-visual-card">
-              <img src={websiteMockup} alt="Premium website mockup" />
+              <img src={belfoundryIdentity} alt="BelFoundry identity system mockup" />
 
               <div>
                 <p>BelFoundry Identity System</p>
@@ -324,14 +327,40 @@ function App() {
               </div>
             </article>
 
-            <article className="work-card">
-              <p>TXMEG Brand Launch Support</p>
-              <h3>A simple premium web presence, product visuals, and launch content direction for an online scrubs and hospital essentials business.</h3>
+            <article className="work-card work-small-card">
+              <img src={txmegMockup} alt="TXMEG website mockup" />
+
+              <div>
+                <p>TXMEG Brand Launch Support</p>
+                <h3>A soft-premium landing page and WhatsApp ordering flow for a medical wear and hospital essentials brand.</h3>
+
+                <a
+                  href="https://txmeg.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="work-link"
+                >
+                  View Live Project
+                </a>
+              </div>
             </article>
 
-            <article className="work-card">
-              <p>Website Transformation</p>
-              <h3>A before-and-after website upgrade for a credible estate surveying and valuation company that needed a stronger online presence.</h3>
+            <article className="work-card work-small-card">
+              <img src={odumTransformation} alt="Odum.O.Partners website transformation mockup" />
+
+              <div>
+                <p>Website Transformation</p>
+                <h3>A before-and-after website upgrade for a credible estate surveying and valuation company that needed a stronger online presence.</h3>
+
+                <a
+                  href="https://odum-estate-surveyor.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="work-link"
+                >
+                  View Live Project
+                </a>
+              </div>
             </article>
           </div>
         </FadeIn>
