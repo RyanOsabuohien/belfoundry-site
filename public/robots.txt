@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://belfoundry.com/sitemap.xml
+Sitemap: https://www.bel-foundry.com/sitemap.xml

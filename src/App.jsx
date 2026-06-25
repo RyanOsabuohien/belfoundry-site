@@ -370,10 +370,10 @@ function App() {
         <FadeIn className="section-inner challenge-card">
           <p className="section-label">Coming In July</p>
 
-          <h2>The Second-Half Brand Reset Challenge</h2>
+          <h2>The Second-Half Brand Comeback Challenge</h2>
 
           <p>
-            A 30-day brand-building challenge for founders, creators, startups, and business
+            A 21-day brand-building challenge for founders, creators, startups, and business
             owners ready to stop postponing their brand and enter the second half of the year
             with more clarity, consistency, and confidence.
           </p>
@@ -461,13 +461,18 @@ function App() {
               <span>Email coming soon</span>
             </div>
 
-            <div>
-              <h4>Social</h4>
-              <span>Instagram: @belfoundry</span>
-              <span>LinkedIn: BelFoundry</span>
-              <span>X/Twitter: @belfoundry</span>
-              <span>TikTok: @belfoundry</span>
-              <span>Facebook: BelFoundry</span>
+            <div className="footer-socials">
+              <a href="https://www.instagram.com/belfoundry/" target="_blank" rel="noreferrer">
+                Instagram
+              </a>
+
+              <a href="https://www.tiktok.com/@belfoundry" target="_blank" rel="noreferrer">
+                TikTok
+              </a>
+
+              <a href="https://www.facebook.com/share/1Ch37CHXbF/" target="_blank" rel="noreferrer">
+                Facebook
+              </a>
             </div>
 
             <div>
